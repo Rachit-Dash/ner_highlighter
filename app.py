@@ -3,9 +3,9 @@ import streamlit as st
 from nltk import pos_tag, ne_chunk, word_tokenize
 from nltk.tree import Tree
 
-# ===============================
+
 # Auto-download NLTK resources
-# ===============================
+
 required_packages = {
     'punkt': 'tokenizers/punkt',
     'averaged_perceptron_tagger': 'taggers/averaged_perceptron_tagger',
@@ -36,9 +36,8 @@ def extract_entities(text):
             spans.append((entity, label))
     return spans
 
-# ===============================
+
 # Color Mapping
-# ===============================
 ENTITY_COLORS = {
     "PERSON": "lightcoral",
     "ORGANIZATION": "lightblue",
@@ -47,9 +46,8 @@ ENTITY_COLORS = {
     "DATE": "orange",
 }
 
-# ===============================
+
 # Streamlit UI
-# ===============================
 st.set_page_config(page_title="NER Highlighter", page_icon="🖍", layout="wide")
 st.title("🖍 Named Entity Recognition (NER) Highlighter")
 st.markdown("**Highlighting names, places, dates, organizations from your text using NLTK.**")
