@@ -20,9 +20,9 @@ for pkg, path in required_packages.items():
         st.write(f"Downloading NLTK resource: {pkg}...")
         nltk.download(pkg)
 
-# ===============================
+
 # Entity Extraction Function
-# ===============================
+
 def extract_entities(text):
     words = word_tokenize(text)
     pos_tags = pos_tag(words)
